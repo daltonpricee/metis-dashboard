@@ -1,0 +1,16 @@
+customer_id,name,segment,join_date,total_orders,total_spent,last_visit
+C001,Alex Rivera,Professional,2024-06-15,87,1348.5,2026-06-01
+C002,Jordan Lee,Student,2025-01-10,42,567.0,2026-06-05
+C003,Morgan Chen,Professional,2024-03-22,124,1922.0,2026-06-08
+C004,Casey Brooks,Student,2025-04-01,28,378.0,2026-05-28
+C005,Taylor Kim,Professional,2024-09-11,96,1488.0,2026-06-07
+C006,Riley Patel,Student,2025-02-18,35,472.5,2026-06-03
+C007,Avery Nguyen,Professional,2024-01-05,156,2418.0,2026-06-09
+C008,Quinn Davis,Student,2024-11-30,51,688.5,2026-06-06
+C009,Harper Wilson,Professional,2024-07-20,78,1209.0,2026-06-04
+C010,Blake Thompson,Student,2025-03-14,31,418.5,2026-05-30
+C011,Dakota Ramirez,Professional,2024-04-08,110,1705.0,2026-06-08
+C012,Sage Martinez,Student,2025-05-22,19,256.5,2026-06-02
+C013,Rowan Garcia,Professional,2024-02-14,140,2170.0,2026-06-09
+C014,Finley Brown,Student,2024-10-05,58,783.0,2026-06-07
+C015,Emery Scott,Professional,2024-08-19,89,1379.5,2026-06-05
